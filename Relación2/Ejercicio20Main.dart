@@ -1,4 +1,4 @@
-import 'estadisticas_lib.dart';
+import 'Ejercicio20Funciones.dart';
 
 void main() {
   List<double> maximasSemana = [22.5, 25.0, 28.4, 24.1, 19.8, 21.0, 23.2];

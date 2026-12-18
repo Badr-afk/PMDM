@@ -1,4 +1,3 @@
-import 'dart:io';
 
 //Funciones
 void generarEtiqueta(String producto, [String? categoria, String? descuento]) {

@@ -1,4 +1,4 @@
-import '../lib/factorial.dart';
+import 'package:ejercicio17/factorial.dart';
 import 'package:test/test.dart';
 
 void main() {

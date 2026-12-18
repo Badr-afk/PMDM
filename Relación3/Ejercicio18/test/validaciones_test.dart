@@ -1,4 +1,4 @@
-import '../lib/validaciones.dart';
+import 'package:ejercicio18/validaciones.dart';
 import 'package:test/test.dart';
 
 void main() {

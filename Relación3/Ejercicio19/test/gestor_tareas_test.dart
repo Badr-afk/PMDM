@@ -1,4 +1,4 @@
-import '../lib/gestor_tareas.dart';
+import 'package:ejercicio19/gestor_tareas.dart';
 import 'package:test/test.dart';
 
 void main() {
